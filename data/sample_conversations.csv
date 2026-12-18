@@ -1,0 +1,601 @@
+conversation_id,timestamp,channel,user_message,intent,confidence,transferred,satisfaction
+C0001,2026-11-23T08:44:21,site,quais formas de pagamento vocês aceitam,payment_methods,0.86,no,5
+C0002,2026-11-23T08:54:08,site,Cancelar compra?,cancel_order,0.87,no,5
+C0003,2026-11-23T09:01:16,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.89,no,
+C0004,2026-11-23T09:21:13,app,como cancelo o pedido?,cancel_order,0.99,no,
+C0005,2026-11-23T09:33:49,site,Meu pedido já saiu para entrega??,order_status,0.99,no,4
+C0006,2026-11-23T09:40:27,site,ACEITA PIX?,payment_methods,0.73,no,5
+C0007,2026-11-23T09:40:50,site,ENVIAR NOTA FISCAL POR E-MAIL,invoice_copy,0.70,no,
+C0008,2026-11-23T09:59:23,app,qual o status do meu pedido?,order_status,0.78,no,4
+C0009,2026-11-23T10:16:03,whatsapp,onde está meu pedido,order_status,0.94,no,
+C0010,2026-11-23T10:24:40,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.93,no,
+C0011,2026-11-23T10:31:22,whatsapp,alterar endereço,change_address,0.57,no,3
+C0012,2026-11-23T10:43:35,whatsapp,DÁ PARA PARCELAR NO CARTÃO?,payment_methods,0.77,no,4
+C0013,2026-11-23T10:50:16,site,quais formas de pagamento vocês aceitam,payment_methods,0.78,no,2
+C0014,2026-11-23T10:54:36,site,Recebi o pedido errado!,fallback,0.30,no,1
+C0015,2026-11-23T11:13:04,whatsapp,QUAIS FORMAS DE PAGAMENTO VOCÊS ACEITAM,payment_methods,0.88,no,
+C0016,2026-11-23T11:26:40,site,trocar o local de entrega,change_address,0.58,yes,4
+C0017,2026-11-23T11:34:22,site,aceita pix?,payment_methods,0.82,yes,
+C0018,2026-11-23T12:52:16,whatsapp,ONDE ESTÁ MEU PEDIDO,order_status,0.98,no,4
+C0019,2026-11-23T12:54:09,app,errei o endereço do pedido,change_address,0.53,no,5
+C0020,2026-11-23T13:59:19,whatsapp,meu pedido atrasou,order_status,0.91,no,3
+C0021,2026-11-23T14:04:56,whatsapp,Meu pedido atrasou?,order_status,0.85,no,5
+C0022,2026-11-23T14:28:46,whatsapp,Qual o status do meu pedido?.,order_status,0.88,no,
+C0023,2026-11-23T15:09:41,site,rastrear pedido,order_status,0.97,no,
+C0024,2026-11-23T15:54:25,whatsapp,O CUPOM DE DESCONTO NÃO FUNCIONOU,fallback,0.19,no,
+C0025,2026-11-23T15:54:36,whatsapp,Meu pedido atrasou,order_status,0.99,no,
+C0026,2026-11-23T16:14:35,site,preciso da nota fiscal do pedido,invoice_copy,0.87,no,
+C0027,2026-11-23T17:09:43,whatsapp,atendente humano por favor por favor,talk_to_agent,0.98,yes,
+C0028,2026-11-23T17:11:45,whatsapp,meu pedido já saiu para entrega?,order_status,0.83,no,
+C0029,2026-11-23T17:44:07,whatsapp,me transfere para um atendente,talk_to_agent,0.98,yes,
+C0030,2026-11-23T17:59:42,site,Faltou um item no meu pedido!,fallback,0.23,yes,
+C0031,2026-11-23T18:15:15,whatsapp,Meu pedido já saiu para entrega?,order_status,0.92,no,
+C0032,2026-11-23T18:22:02,whatsapp,RASTREAR PEDIDO,order_status,0.88,no,3
+C0033,2026-11-23T18:49:40,whatsapp,Recebi o pedido errado,fallback,0.25,yes,
+C0034,2026-11-23T19:13:13,whatsapp,aceita pix?,payment_methods,0.72,no,
+C0035,2026-11-23T19:24:59,app,o cupom de desconto não funcionou,fallback,0.07,yes,1
+C0036,2026-11-23T19:59:31,app,rastrear pedido,order_status,0.95,yes,
+C0037,2026-11-23T20:25:32,whatsapp,quero falar com um atendente,talk_to_agent,0.87,yes,3
+C0038,2026-11-23T21:10:06,whatsapp,dá para parcelar no cartão?,payment_methods,0.81,no,5
+C0039,2026-11-23T21:30:23,site,o cupom de desconto não funcionou,fallback,0.05,no,
+C0040,2026-11-23T21:55:00,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.76,no,
+C0041,2026-11-24T08:53:35,app,Quero mudar o endereço de entrega!,change_address,0.54,yes,
+C0042,2026-11-24T08:54:21,site,meu pedido atrasou,order_status,0.88,no,
+C0043,2026-11-24T09:42:22,site,o entregador não encontrou meu endereço,fallback,0.10,no,
+C0044,2026-11-24T10:00:26,whatsapp,posso pagar com vale refeição,payment_methods,0.62,no,3
+C0045,2026-11-24T10:12:00,site,Meu pedido já saiu para entrega?.,order_status,0.86,no,
+C0046,2026-11-24T10:47:40,app,ATENDENTE HUMANO POR FAVOR,talk_to_agent,0.85,yes,
+C0047,2026-11-24T10:49:34,whatsapp,me transfere para um atendente,talk_to_agent,0.82,yes,2
+C0048,2026-11-24T10:50:11,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.92,no,
+C0049,2026-11-24T11:08:54,site,alterar endereço,change_address,0.70,no,5
+C0050,2026-11-24T11:34:53,site,aceita pix?,payment_methods,0.78,no,
+C0051,2026-11-24T11:50:08,whatsapp,o entregador não encontrou meu endereço,fallback,0.29,yes,
+C0052,2026-11-24T12:23:14,whatsapp,Errei o endereço do pedido?,change_address,0.61,no,4
+C0053,2026-11-24T12:29:28,whatsapp,meu pedido já saiu para entrega? por favor,order_status,0.77,no,
+C0054,2026-11-24T12:50:43,whatsapp,MEU PEDIDO ATRASOU,order_status,0.81,no,
+C0055,2026-11-24T13:23:56,whatsapp,onde está meu pedido por favor,order_status,0.90,no,5
+C0056,2026-11-24T13:54:22,site,quanto tempo falta para chegar meu pedido,order_status,0.88,no,2
+C0057,2026-11-24T14:16:34,site,POSSO PAGAR COM VALE REFEIÇÃO,payment_methods,0.82,no,
+C0058,2026-11-24T14:25:11,site,preciso da nota fiscal do pedido,invoice_copy,0.38,no,4
+C0059,2026-11-24T14:28:20,app,quero falar com um atendente,talk_to_agent,0.78,yes,4
+C0060,2026-11-24T14:37:19,site,enviar nota fiscal por e-mail,invoice_copy,0.92,no,4
+C0061,2026-11-24T14:42:38,site,Errei o endereço do pedido.,change_address,0.54,no,5
+C0062,2026-11-24T15:02:18,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.89,no,
+C0063,2026-11-24T15:07:41,site,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0064,2026-11-24T15:32:14,app,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.95,no,
+C0065,2026-11-24T15:54:07,whatsapp,meu pedido atrasou por favor,order_status,0.84,no,5
+C0066,2026-11-24T16:12:49,site,cancelar compra,cancel_order,0.86,no,
+C0067,2026-11-24T16:58:29,whatsapp,ONDE ESTÁ MEU PEDIDO,order_status,0.99,no,5
+C0068,2026-11-24T17:30:44,whatsapp,quero cancelar meu pedido,cancel_order,0.88,no,
+C0069,2026-11-24T19:33:40,site,cobraram duas vezes no cartão,fallback,0.06,yes,
+C0070,2026-11-24T19:54:33,app,Falar com uma pessoa!,talk_to_agent,0.90,yes,
+C0071,2026-11-24T19:57:19,whatsapp,quero cancelar meu pedido,cancel_order,0.99,no,
+C0072,2026-11-24T20:07:58,site,enviar nota fiscal por e-mail,invoice_copy,0.85,no,1
+C0073,2026-11-24T20:34:49,whatsapp,rastrear pedido,order_status,0.87,no,4
+C0074,2026-11-24T21:18:55,whatsapp,meu reembolso ainda não caiu,fallback,0.22,no,
+C0075,2026-11-24T21:19:04,app,quero falar com um atendente,talk_to_agent,0.90,yes,2
+C0076,2026-11-24T21:36:42,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.94,no,5
+C0077,2026-11-24T21:45:42,site,aceita pix?,payment_methods,0.87,no,5
+C0078,2026-11-25T08:02:42,whatsapp,meu pedido já saiu para entrega?,order_status,0.91,no,4
+C0079,2026-11-25T08:25:40,whatsapp,quero cancelar meu pedido,cancel_order,0.84,no,
+C0080,2026-11-25T09:13:09,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.71,no,
+C0081,2026-11-25T09:15:42,whatsapp,o cupom de desconto não funcionou,fallback,0.28,no,
+C0082,2026-11-25T09:19:45,whatsapp,ATENDENTE HUMANO POR FAVOR,talk_to_agent,0.87,yes,
+C0083,2026-11-25T09:32:40,whatsapp,cadê minha nota fiscal,invoice_copy,0.73,no,4
+C0084,2026-11-25T10:13:51,whatsapp,ACEITA PIX?,payment_methods,0.67,no,
+C0085,2026-11-25T10:18:07,site,posso pagar com vale refeição,payment_methods,0.74,no,
+C0086,2026-11-25T10:26:38,site,errei o endereço do pedido,change_address,0.59,no,
+C0087,2026-11-25T10:43:18,site,alterar endereço,change_address,0.72,no,4
+C0088,2026-11-25T10:46:00,app,posso pagar com vale refeição,payment_methods,0.80,no,5
+C0089,2026-11-25T11:11:53,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.89,yes,
+C0090,2026-11-25T11:52:25,whatsapp,onde está meu pedido,order_status,0.37,no,
+C0091,2026-11-25T11:53:26,site,rastrear pedido,order_status,0.84,no,
+C0092,2026-11-25T12:19:40,site,atendente humano por favor,talk_to_agent,0.77,yes,
+C0093,2026-11-25T12:45:24,whatsapp,MEU PEDIDO ATRASOU,order_status,0.94,no,
+C0094,2026-11-25T13:04:35,whatsapp,qual o status do meu pedido?,order_status,0.98,no,
+C0095,2026-11-25T13:10:03,whatsapp,meu pedido já saiu para entrega?,order_status,0.91,no,
+C0096,2026-11-25T13:19:21,whatsapp,Onde está meu pedido.,order_status,0.81,no,
+C0097,2026-11-25T13:23:58,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.78,no,
+C0098,2026-11-25T13:35:00,site,aceita pix?,payment_methods,0.71,yes,
+C0099,2026-11-25T13:40:03,whatsapp,Quais formas de pagamento vocês aceitam!,payment_methods,0.85,no,
+C0100,2026-11-25T13:45:18,whatsapp,Falar com uma pessoa,talk_to_agent,0.91,yes,
+C0101,2026-11-25T13:53:28,site,cobraram duas vezes no cartão,fallback,0.10,no,1
+C0102,2026-11-25T14:11:17,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.88,no,4
+C0103,2026-11-25T14:12:58,site,enviar nota fiscal por e-mail,invoice_copy,0.73,no,
+C0104,2026-11-25T14:15:16,whatsapp,o entregador não encontrou meu endereço,fallback,0.34,no,
+C0105,2026-11-25T14:20:18,site,falar com uma pessoa,talk_to_agent,0.85,no,
+C0106,2026-11-25T15:00:33,site,quero cancelar meu pedido,cancel_order,0.85,no,
+C0107,2026-11-25T15:10:14,whatsapp,cancelar compra,cancel_order,0.76,no,
+C0108,2026-11-25T15:14:20,app,quero mudar o endereço de entrega,change_address,0.71,no,
+C0109,2026-11-25T15:24:17,app,quais formas de pagamento vocês aceitam,payment_methods,0.67,no,5
+C0110,2026-11-25T15:43:06,whatsapp,qual o status do meu pedido? por favor,order_status,0.99,no,
+C0111,2026-11-25T15:44:31,whatsapp,quero trocar o produto,fallback,0.32,yes,
+C0112,2026-11-25T15:52:57,site,onde está meu pedido,order_status,0.94,no,
+C0113,2026-11-25T15:57:39,site,trocar o local de entrega,change_address,0.62,no,
+C0114,2026-11-25T16:06:25,site,quanto tempo falta para chegar meu pedido,order_status,0.86,no,
+C0115,2026-11-25T16:47:35,whatsapp,DÁ PARA PARCELAR NO CARTÃO?,payment_methods,0.81,no,
+C0116,2026-11-25T17:45:05,whatsapp,como cancelo o pedido? por favor,cancel_order,0.89,no,
+C0117,2026-11-25T18:19:10,app,quanto tempo falta para chegar meu pedido,order_status,0.99,no,
+C0118,2026-11-25T18:32:02,app,PRECISO DA NOTA FISCAL DO PEDIDO,invoice_copy,0.76,no,4
+C0119,2026-11-25T18:43:27,site,RASTREAR PEDIDO,order_status,0.86,no,
+C0120,2026-11-25T19:24:20,whatsapp,QUAL O STATUS DO MEU PEDIDO?,order_status,0.99,no,
+C0121,2026-11-25T19:27:50,site,preciso cancelar o pedido de hoje,cancel_order,0.95,no,4
+C0122,2026-11-25T19:34:18,whatsapp,Quero falar com um atendente!,talk_to_agent,0.91,yes,
+C0123,2026-11-25T19:55:30,whatsapp,dá para parcelar no cartão?,payment_methods,0.76,no,
+C0124,2026-11-25T19:56:31,site,meu reembolso ainda não caiu,fallback,0.05,yes,
+C0125,2026-11-25T20:29:06,whatsapp,cadê minha nota fiscal,invoice_copy,0.85,no,
+C0126,2026-11-25T20:37:57,site,O CUPOM DE DESCONTO NÃO FUNCIONOU,fallback,0.24,yes,2
+C0127,2026-11-25T21:38:43,site,DÁ PARA PARCELAR NO CARTÃO?,payment_methods,0.70,no,
+C0128,2026-11-26T08:07:48,whatsapp,o cupom de desconto não funcionou,fallback,0.20,yes,
+C0129,2026-11-26T08:33:30,whatsapp,errei o endereço do pedido,change_address,0.61,yes,3
+C0130,2026-11-26T09:15:46,whatsapp,posso pagar com vale refeição,payment_methods,0.74,no,
+C0131,2026-11-26T09:26:54,whatsapp,aceita pix?,payment_methods,0.80,no,
+C0132,2026-11-26T09:33:06,site,atendente humano por favor,talk_to_agent,0.87,no,
+C0133,2026-11-26T10:21:15,whatsapp,quero cancelar meu pedido,cancel_order,0.81,no,5
+C0134,2026-11-26T10:39:54,site,posso pagar com vale refeição,payment_methods,0.78,no,5
+C0135,2026-11-26T10:42:42,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.86,no,
+C0136,2026-11-26T10:47:25,site,cadê minha nota fiscal,invoice_copy,0.74,no,3
+C0137,2026-11-26T10:50:36,whatsapp,quero falar com um atendente,talk_to_agent,0.83,yes,5
+C0138,2026-11-26T10:51:47,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.76,no,
+C0139,2026-11-26T11:16:51,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.86,no,5
+C0140,2026-11-26T11:34:33,site,segunda via da nota fiscal,invoice_copy,0.82,no,
+C0141,2026-11-26T12:10:50,site,posso pagar com vale refeição por favor,payment_methods,0.79,yes,
+C0142,2026-11-26T12:21:20,app,RASTREAR PEDIDO,order_status,0.85,no,
+C0143,2026-11-26T12:42:37,whatsapp,cadê minha nota fiscal,invoice_copy,0.79,no,
+C0144,2026-11-26T12:56:09,app,meu pedido atrasou,order_status,0.82,no,
+C0145,2026-11-26T13:45:26,whatsapp,ME TRANSFERE PARA UM ATENDENTE,talk_to_agent,0.89,yes,
+C0146,2026-11-26T13:59:30,site,onde está meu pedido,order_status,0.89,no,
+C0147,2026-11-26T14:31:03,app,PRECISO CANCELAR O PEDIDO DE HOJE,cancel_order,0.91,no,
+C0148,2026-11-26T15:05:16,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.79,no,
+C0149,2026-11-26T15:23:37,app,quero mudar o endereço de entrega,change_address,0.58,no,
+C0150,2026-11-26T15:24:07,whatsapp,rastrear pedido,order_status,0.78,no,5
+C0151,2026-11-26T15:47:49,whatsapp,me transfere para um atendente,talk_to_agent,0.85,yes,
+C0152,2026-11-26T15:59:25,site,Rastrear pedido.,order_status,0.96,no,5
+C0153,2026-11-26T16:08:46,app,onde está meu pedido,order_status,0.92,no,
+C0154,2026-11-26T16:15:19,app,como cancelo o pedido?,cancel_order,0.93,no,
+C0155,2026-11-26T16:50:50,site,Preciso da nota fiscal do pedido,invoice_copy,0.76,no,
+C0156,2026-11-26T17:41:06,app,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0157,2026-11-26T17:42:30,whatsapp,segunda via da nota fiscal,invoice_copy,0.91,no,
+C0158,2026-11-26T18:28:51,whatsapp,alterar endereço,change_address,0.58,no,5
+C0159,2026-11-26T19:03:37,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.89,no,
+C0160,2026-11-26T19:09:18,whatsapp,o entregador não encontrou meu endereço,fallback,0.05,yes,
+C0161,2026-11-26T20:05:28,whatsapp,posso pagar com vale refeição,payment_methods,0.77,no,
+C0162,2026-11-26T20:59:49,whatsapp,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.92,no,
+C0163,2026-11-26T21:10:51,site,preciso cancelar o pedido de hoje,cancel_order,0.76,yes,
+C0164,2026-11-26T21:28:56,whatsapp,MEU REEMBOLSO AINDA NÃO CAIU,fallback,0.18,yes,
+C0165,2026-11-27T08:14:25,app,MEU PEDIDO ATRASOU,order_status,0.85,no,
+C0166,2026-11-27T08:19:14,whatsapp,O entregador não encontrou meu endereço?,fallback,0.21,no,
+C0167,2026-11-27T08:21:29,site,Onde está meu pedido!,order_status,0.82,no,
+C0168,2026-11-27T08:32:52,site,segunda via da nota fiscal,invoice_copy,0.36,no,
+C0169,2026-11-27T09:56:06,site,Meu pedido atrasou?,order_status,0.94,no,
+C0170,2026-11-27T10:02:44,app,cancelar compra,cancel_order,0.82,no,
+C0171,2026-11-27T10:49:29,site,segunda via da nota fiscal,invoice_copy,0.69,no,3
+C0172,2026-11-27T10:53:03,site,Quero cancelar meu pedido,cancel_order,0.82,no,4
+C0173,2026-11-27T11:33:19,whatsapp,preciso da nota fiscal do pedido por favor,invoice_copy,0.77,yes,
+C0174,2026-11-27T12:08:45,whatsapp,ACEITA PIX?,payment_methods,0.76,no,5
+C0175,2026-11-27T12:14:07,site,O entregador não encontrou meu endereço!,fallback,0.16,yes,
+C0176,2026-11-27T12:29:03,whatsapp,Meu pedido atrasou,order_status,0.94,no,
+C0177,2026-11-27T12:46:54,site,alterar endereço,change_address,0.70,no,5
+C0178,2026-11-27T13:33:26,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.88,no,
+C0179,2026-11-27T14:04:38,whatsapp,cadê minha nota fiscal,invoice_copy,0.73,no,4
+C0180,2026-11-27T14:44:51,site,onde está meu pedido,order_status,0.99,no,
+C0181,2026-11-27T15:01:05,app,cancelar compra,cancel_order,0.86,no,
+C0182,2026-11-27T15:04:44,whatsapp,qual o status do meu pedido?,order_status,0.85,no,
+C0183,2026-11-27T15:11:43,whatsapp,como cancelo o pedido?,cancel_order,0.84,no,
+C0184,2026-11-27T15:16:42,whatsapp,dá para parcelar no cartão?,payment_methods,0.84,no,4
+C0185,2026-11-27T15:49:55,app,meu pedido atrasou,order_status,0.83,no,5
+C0186,2026-11-27T15:57:18,app,o entregador não encontrou meu endereço,fallback,0.20,no,
+C0187,2026-11-27T16:52:50,site,alterar endereço,change_address,0.59,no,4
+C0188,2026-11-27T17:02:48,site,quero falar com um atendente,talk_to_agent,0.85,yes,
+C0189,2026-11-27T17:15:10,whatsapp,quero mudar o endereço de entrega,change_address,0.64,no,5
+C0190,2026-11-27T17:36:39,whatsapp,Qual o status do meu pedido?,order_status,0.94,no,
+C0191,2026-11-27T17:47:52,site,Posso pagar com vale refeição,payment_methods,0.92,no,3
+C0192,2026-11-27T17:56:34,whatsapp,Trocar o local de entrega,change_address,0.67,no,
+C0193,2026-11-27T18:37:25,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.76,no,5
+C0194,2026-11-27T18:48:46,site,posso pagar com vale refeição,payment_methods,0.79,no,3
+C0195,2026-11-27T18:53:28,whatsapp,meu pedido atrasou,order_status,0.96,no,5
+C0196,2026-11-27T19:01:25,whatsapp,QUERO CANCELAR MEU PEDIDO,cancel_order,0.83,no,
+C0197,2026-11-27T20:18:45,whatsapp,dá para parcelar no cartão?,payment_methods,0.80,no,5
+C0198,2026-11-27T20:27:44,app,qual o status do meu pedido?,order_status,0.90,no,
+C0199,2026-11-27T20:47:39,whatsapp,quero mudar o endereço de entrega,change_address,0.56,yes,
+C0200,2026-11-27T21:00:18,site,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0201,2026-11-27T21:02:28,whatsapp,meu reembolso ainda não caiu,fallback,0.30,yes,
+C0202,2026-11-27T21:16:00,site,meu pedido já saiu para entrega?,order_status,0.83,no,
+C0203,2026-11-27T21:22:17,site,ONDE ESTÁ MEU PEDIDO,order_status,0.89,no,5
+C0204,2026-11-27T21:23:08,site,Qual o status do meu pedido?.,order_status,0.97,no,
+C0205,2026-11-27T21:44:04,site,quais formas de pagamento vocês aceitam,payment_methods,0.85,no,
+C0206,2026-11-27T21:45:44,site,Errei o endereço do pedido?,change_address,0.55,yes,5
+C0207,2026-11-27T21:50:06,whatsapp,Meu pedido atrasou,order_status,0.94,no,2
+C0208,2026-11-27T21:50:55,whatsapp,PRECISO DA NOTA FISCAL DO PEDIDO,invoice_copy,0.73,no,
+C0209,2026-11-27T21:53:38,app,trocar o local de entrega,change_address,0.64,yes,
+C0210,2026-11-28T08:10:50,whatsapp,RECEBI O PEDIDO ERRADO,fallback,0.08,no,
+C0211,2026-11-28T08:23:19,whatsapp,Quero falar com um atendente.,talk_to_agent,0.85,yes,
+C0212,2026-11-28T08:24:43,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.86,no,
+C0213,2026-11-28T08:35:55,site,POSSO PAGAR COM VALE REFEIÇÃO,payment_methods,0.71,yes,
+C0214,2026-11-28T08:39:40,site,recebi o pedido errado,fallback,0.26,yes,2
+C0215,2026-11-28T09:05:20,site,Quanto tempo falta para chegar meu pedido.,order_status,0.98,no,
+C0216,2026-11-28T09:07:17,whatsapp,qual o status do meu pedido?,order_status,0.85,no,
+C0217,2026-11-28T09:29:07,whatsapp,qual o status do meu pedido?,order_status,0.83,no,
+C0218,2026-11-28T09:31:47,site,CADÊ MINHA NOTA FISCAL,invoice_copy,0.84,no,
+C0219,2026-11-28T09:48:17,site,quanto tempo falta para chegar meu pedido,order_status,0.98,no,5
+C0220,2026-11-28T09:50:45,whatsapp,Alterar endereço!,change_address,0.66,no,
+C0221,2026-11-28T09:53:45,site,preciso da nota fiscal do pedido,invoice_copy,0.78,no,3
+C0222,2026-11-28T10:07:25,whatsapp,recebi o pedido errado,fallback,0.27,no,
+C0223,2026-11-28T10:13:35,site,meu pedido já saiu para entrega?,order_status,0.95,no,
+C0224,2026-11-28T10:31:13,whatsapp,Cadê minha nota fiscal?,invoice_copy,0.71,no,
+C0225,2026-11-28T11:00:16,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.83,no,3
+C0226,2026-11-28T11:26:58,site,Onde está meu pedido,order_status,0.75,no,
+C0227,2026-11-28T11:46:42,site,recebi o pedido errado,fallback,0.05,no,
+C0228,2026-11-28T12:36:50,app,Rastrear pedido.,order_status,0.88,no,5
+C0229,2026-11-28T12:44:23,whatsapp,quero mudar o endereço de entrega,change_address,0.48,no,1
+C0230,2026-11-28T13:10:54,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.89,no,
+C0231,2026-11-28T13:23:18,whatsapp,falar com uma pessoa,talk_to_agent,0.80,yes,3
+C0232,2026-11-28T13:57:17,whatsapp,falar com uma pessoa,talk_to_agent,0.91,yes,
+C0233,2026-11-28T13:57:24,site,falar com uma pessoa,talk_to_agent,0.99,yes,5
+C0234,2026-11-28T14:08:48,whatsapp,rastrear pedido,order_status,0.99,no,
+C0235,2026-11-28T14:16:24,site,quero falar com um atendente,talk_to_agent,0.96,yes,4
+C0236,2026-11-28T14:20:42,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.69,no,
+C0237,2026-11-28T14:23:11,whatsapp,Quais formas de pagamento vocês aceitam.,payment_methods,0.72,no,
+C0238,2026-11-28T14:36:57,app,cancelar compra,cancel_order,0.72,no,
+C0239,2026-11-28T15:25:47,whatsapp,Quais formas de pagamento vocês aceitam?,payment_methods,0.82,no,
+C0240,2026-11-28T15:44:50,whatsapp,QUAL O STATUS DO MEU PEDIDO?,order_status,0.94,no,5
+C0241,2026-11-28T16:22:43,site,cadê minha nota fiscal,invoice_copy,0.86,no,5
+C0242,2026-11-28T16:52:48,whatsapp,segunda via da nota fiscal,invoice_copy,0.75,no,
+C0243,2026-11-28T17:14:14,app,quero falar com um atendente,talk_to_agent,0.95,yes,
+C0244,2026-11-28T17:27:17,site,cadê minha nota fiscal,invoice_copy,0.85,no,
+C0245,2026-11-28T18:47:44,app,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0246,2026-11-28T19:07:48,whatsapp,meu pedido atrasou,order_status,0.80,no,
+C0247,2026-11-28T20:47:37,whatsapp,cancelar compra,cancel_order,0.83,no,
+C0248,2026-11-28T20:55:56,whatsapp,recebi o pedido errado,fallback,0.16,yes,4
+C0249,2026-11-28T21:06:01,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.87,no,
+C0250,2026-11-28T21:25:17,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.74,no,
+C0251,2026-11-28T21:40:20,whatsapp,TROCAR O LOCAL DE ENTREGA,change_address,0.56,no,
+C0252,2026-11-28T21:53:58,whatsapp,Quanto tempo falta para chegar meu pedido.,order_status,0.92,no,4
+C0253,2026-11-29T08:12:06,whatsapp,onde está meu pedido,order_status,0.79,no,4
+C0254,2026-11-29T08:12:33,whatsapp,segunda via da nota fiscal,invoice_copy,0.96,no,
+C0255,2026-11-29T08:14:14,site,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.87,no,
+C0256,2026-11-29T08:36:55,whatsapp,MEU PEDIDO ATRASOU,order_status,0.77,no,
+C0257,2026-11-29T09:13:51,site,meu reembolso ainda não caiu,fallback,0.15,no,3
+C0258,2026-11-29T09:35:16,whatsapp,Quero mudar o endereço de entrega,change_address,0.36,no,
+C0259,2026-11-29T10:48:21,whatsapp,Qual o status do meu pedido?!,order_status,0.99,no,4
+C0260,2026-11-29T11:08:22,whatsapp,me transfere para um atendente,talk_to_agent,0.85,yes,
+C0261,2026-11-29T11:28:37,whatsapp,errei o endereço do pedido,change_address,0.57,no,
+C0262,2026-11-29T11:39:15,whatsapp,posso pagar com vale refeição,payment_methods,0.79,no,
+C0263,2026-11-29T11:42:28,site,Me transfere para um atendente?,talk_to_agent,0.91,yes,
+C0264,2026-11-29T12:11:01,whatsapp,Dá para parcelar no cartão??,payment_methods,0.70,no,
+C0265,2026-11-29T12:28:47,app,meu reembolso ainda não caiu,fallback,0.06,no,5
+C0266,2026-11-29T12:48:53,whatsapp,meu pedido já saiu para entrega?,order_status,0.86,no,
+C0267,2026-11-29T13:06:09,whatsapp,onde está meu pedido,order_status,0.96,no,5
+C0268,2026-11-29T13:07:59,site,atendente humano por favor,talk_to_agent,0.97,yes,
+C0269,2026-11-29T13:08:29,site,meu reembolso ainda não caiu,fallback,0.33,no,
+C0270,2026-11-29T13:22:12,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.83,yes,
+C0271,2026-11-29T13:42:43,site,errei o endereço do pedido,change_address,0.53,no,4
+C0272,2026-11-29T13:59:53,app,Aceita pix?!,payment_methods,0.76,no,
+C0273,2026-11-29T14:29:55,site,me transfere para um atendente,talk_to_agent,0.86,no,4
+C0274,2026-11-29T14:49:02,site,enviar nota fiscal por e-mail,invoice_copy,0.82,no,
+C0275,2026-11-29T15:49:09,app,quanto tempo falta para chegar meu pedido,order_status,0.86,no,
+C0276,2026-11-29T15:55:58,app,o entregador não encontrou meu endereço por favor,fallback,0.18,no,
+C0277,2026-11-29T15:59:20,app,aceita pix?,payment_methods,0.70,no,
+C0278,2026-11-29T17:06:00,whatsapp,meu pedido já saiu para entrega?,order_status,0.99,no,
+C0279,2026-11-29T17:32:57,whatsapp,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.93,no,5
+C0280,2026-11-29T17:35:53,whatsapp,O CUPOM DE DESCONTO NÃO FUNCIONOU,fallback,0.25,yes,1
+C0281,2026-11-29T17:38:50,site,qual o status do meu pedido?,order_status,0.96,no,4
+C0282,2026-11-29T17:53:15,whatsapp,o entregador não encontrou meu endereço,fallback,0.18,no,2
+C0283,2026-11-29T18:05:54,whatsapp,meu reembolso ainda não caiu,fallback,0.28,yes,3
+C0284,2026-11-29T18:47:57,whatsapp,aceita pix?,payment_methods,0.73,no,
+C0285,2026-11-29T18:48:57,site,quais formas de pagamento vocês aceitam,payment_methods,0.72,no,
+C0286,2026-11-29T19:03:53,whatsapp,o cupom de desconto não funcionou,fallback,0.15,no,
+C0287,2026-11-29T19:20:38,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.98,no,1
+C0288,2026-11-29T19:57:26,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.89,yes,
+C0289,2026-11-29T21:14:15,whatsapp,O cupom de desconto não funcionou!,fallback,0.27,no,
+C0290,2026-11-29T21:39:26,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.91,no,2
+C0291,2026-11-29T21:51:35,whatsapp,qual o status do meu pedido?,order_status,0.85,yes,
+C0292,2026-11-29T21:57:06,whatsapp,posso pagar com vale refeição,payment_methods,0.69,no,
+C0293,2026-11-30T08:49:40,whatsapp,meu pedido já saiu para entrega?,order_status,0.94,no,
+C0294,2026-11-30T09:01:40,site,Falar com uma pessoa!,talk_to_agent,0.88,yes,
+C0295,2026-11-30T09:05:25,app,Faltou um item no meu pedido,fallback,0.33,yes,4
+C0296,2026-11-30T09:20:16,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.80,no,
+C0297,2026-11-30T09:30:22,whatsapp,Meu reembolso ainda não caiu,fallback,0.23,no,
+C0298,2026-11-30T09:36:34,app,quanto tempo falta para chegar meu pedido por favor,order_status,0.96,no,
+C0299,2026-11-30T09:40:50,app,ME TRANSFERE PARA UM ATENDENTE,talk_to_agent,0.79,yes,
+C0300,2026-11-30T09:51:57,site,quanto tempo falta para chegar meu pedido,order_status,0.84,no,
+C0301,2026-11-30T09:52:04,whatsapp,ENVIAR NOTA FISCAL POR E-MAIL,invoice_copy,0.82,no,5
+C0302,2026-11-30T09:57:32,whatsapp,O CUPOM DE DESCONTO NÃO FUNCIONOU,fallback,0.25,yes,
+C0303,2026-11-30T10:54:32,whatsapp,Recebi o pedido errado,fallback,0.35,yes,
+C0304,2026-11-30T11:18:42,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.79,no,
+C0305,2026-11-30T11:51:25,site,Recebi o pedido errado.,fallback,0.10,yes,3
+C0306,2026-11-30T11:57:41,site,faltou um item no meu pedido,fallback,0.34,no,3
+C0307,2026-11-30T12:10:25,site,quero cancelar meu pedido,cancel_order,0.84,no,
+C0308,2026-11-30T13:22:13,app,Posso pagar com vale refeição!,payment_methods,0.60,no,
+C0309,2026-11-30T13:38:38,whatsapp,SEGUNDA VIA DA NOTA FISCAL,invoice_copy,0.81,no,
+C0310,2026-11-30T14:00:02,whatsapp,onde está meu pedido,order_status,0.95,no,
+C0311,2026-11-30T14:17:13,site,QUERO FALAR COM UM ATENDENTE,talk_to_agent,0.85,yes,
+C0312,2026-11-30T14:25:54,site,meu pedido atrasou,order_status,0.36,no,
+C0313,2026-11-30T14:56:40,site,onde está meu pedido,order_status,0.99,no,
+C0314,2026-11-30T15:10:46,site,Quanto tempo falta para chegar meu pedido.,order_status,0.93,no,
+C0315,2026-11-30T15:28:43,whatsapp,atendente humano por favor,talk_to_agent,0.86,yes,
+C0316,2026-11-30T15:41:12,site,Qual o status do meu pedido??,order_status,0.99,no,
+C0317,2026-11-30T15:43:33,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.85,no,
+C0318,2026-11-30T15:51:02,site,quero mudar o endereço de entrega,change_address,0.64,no,
+C0319,2026-11-30T16:40:20,site,errei o endereço do pedido,change_address,0.59,no,
+C0320,2026-11-30T16:46:40,whatsapp,alterar endereço,change_address,0.61,no,
+C0321,2026-11-30T17:09:28,whatsapp,meu pedido já saiu para entrega?,order_status,0.99,no,
+C0322,2026-11-30T18:01:11,whatsapp,meu reembolso ainda não caiu,fallback,0.27,yes,
+C0323,2026-11-30T18:07:17,whatsapp,Qual o status do meu pedido?,order_status,0.86,no,4
+C0324,2026-11-30T19:19:41,whatsapp,ERREI O ENDEREÇO DO PEDIDO,change_address,0.71,no,
+C0325,2026-11-30T19:27:11,whatsapp,quero trocar o produto,fallback,0.28,yes,1
+C0326,2026-11-30T19:33:38,whatsapp,errei o endereço do pedido,change_address,0.67,no,5
+C0327,2026-11-30T19:41:23,whatsapp,dá para parcelar no cartão? por favor,payment_methods,0.81,no,
+C0328,2026-11-30T20:04:23,whatsapp,Meu pedido já saiu para entrega?.,order_status,0.87,no,
+C0329,2026-11-30T20:18:49,whatsapp,meu pedido atrasou,order_status,0.88,no,
+C0330,2026-11-30T20:40:03,whatsapp,o entregador não encontrou meu endereço,fallback,0.33,no,
+C0331,2026-11-30T20:43:37,site,Rastrear pedido,order_status,0.90,no,4
+C0332,2026-11-30T21:35:05,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.79,no,
+C0333,2026-11-30T21:38:34,whatsapp,O cupom de desconto não funcionou.,fallback,0.26,no,
+C0334,2026-11-30T21:44:43,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.81,no,4
+C0335,2026-11-30T21:44:58,whatsapp,onde está meu pedido,order_status,0.96,no,5
+C0336,2026-12-01T08:02:02,whatsapp,Quero trocar o produto.,fallback,0.11,yes,
+C0337,2026-12-01T08:25:16,whatsapp,dá para parcelar no cartão?,payment_methods,0.73,no,
+C0338,2026-12-01T08:39:04,whatsapp,o entregador não encontrou meu endereço,fallback,0.32,yes,
+C0339,2026-12-01T09:37:27,whatsapp,QUAIS FORMAS DE PAGAMENTO VOCÊS ACEITAM,payment_methods,0.78,no,5
+C0340,2026-12-01T09:55:40,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.77,no,
+C0341,2026-12-01T10:18:06,whatsapp,posso pagar com vale refeição,payment_methods,0.85,no,
+C0342,2026-12-01T11:40:14,whatsapp,errei o endereço do pedido,change_address,0.61,no,
+C0343,2026-12-01T11:40:51,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.89,no,5
+C0344,2026-12-01T11:45:12,app,Quero mudar o endereço de entrega,change_address,0.69,no,
+C0345,2026-12-01T11:48:55,site,QUAIS FORMAS DE PAGAMENTO VOCÊS ACEITAM,payment_methods,0.80,no,4
+C0346,2026-12-01T11:51:09,whatsapp,preciso cancelar o pedido de hoje por favor,cancel_order,0.92,no,4
+C0347,2026-12-01T12:08:40,whatsapp,posso pagar com vale refeição,payment_methods,0.86,no,3
+C0348,2026-12-01T12:25:14,site,FALTOU UM ITEM NO MEU PEDIDO,fallback,0.20,yes,
+C0349,2026-12-01T12:47:37,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.82,no,
+C0350,2026-12-01T12:56:54,whatsapp,DÁ PARA PARCELAR NO CARTÃO?,payment_methods,0.64,no,
+C0351,2026-12-01T13:12:26,app,cancelar compra,cancel_order,0.72,no,
+C0352,2026-12-01T13:12:26,whatsapp,quero cancelar meu pedido,cancel_order,0.81,no,
+C0353,2026-12-01T13:49:00,whatsapp,Meu pedido já saiu para entrega?.,order_status,0.90,no,4
+C0354,2026-12-01T13:59:16,whatsapp,onde está meu pedido,order_status,0.93,no,
+C0355,2026-12-01T14:06:01,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.82,no,
+C0356,2026-12-01T14:16:05,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0357,2026-12-01T14:33:08,site,Aceita pix?,payment_methods,0.80,no,3
+C0358,2026-12-01T14:53:59,whatsapp,dá para parcelar no cartão?,payment_methods,0.72,no,3
+C0359,2026-12-01T14:54:08,app,OI,fallback,0.22,no,
+C0360,2026-12-01T14:57:25,site,cancelar compra,cancel_order,0.89,no,
+C0361,2026-12-01T15:11:23,site,alterar endereço,change_address,0.45,no,4
+C0362,2026-12-01T15:26:03,whatsapp,como cancelo o pedido?,cancel_order,0.85,no,4
+C0363,2026-12-01T15:49:47,whatsapp,ERREI O ENDEREÇO DO PEDIDO,change_address,0.64,no,4
+C0364,2026-12-01T16:00:44,site,Quero trocar o produto,fallback,0.12,yes,5
+C0365,2026-12-01T16:07:16,whatsapp,Cancelar compra?,cancel_order,0.88,no,
+C0366,2026-12-01T16:13:41,site,quero mudar o endereço de entrega,change_address,0.68,no,
+C0367,2026-12-01T16:25:47,whatsapp,quero cancelar meu pedido por favor,cancel_order,0.76,no,5
+C0368,2026-12-01T16:38:20,app,preciso da nota fiscal do pedido,invoice_copy,0.83,no,
+C0369,2026-12-01T17:05:15,whatsapp,quero trocar o produto,fallback,0.13,no,
+C0370,2026-12-01T17:18:06,site,Posso pagar com vale refeição?,payment_methods,0.78,no,
+C0371,2026-12-01T17:40:58,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.72,no,
+C0372,2026-12-01T18:22:19,whatsapp,meu pedido já saiu para entrega?,order_status,0.84,no,
+C0373,2026-12-01T18:31:26,site,preciso da nota fiscal do pedido,invoice_copy,0.85,no,
+C0374,2026-12-01T19:24:46,site,meu pedido atrasou,order_status,0.92,no,
+C0375,2026-12-01T20:00:30,whatsapp,meu pedido atrasou,order_status,0.81,no,
+C0376,2026-12-01T20:05:06,whatsapp,O cupom de desconto não funcionou.,fallback,0.07,yes,
+C0377,2026-12-01T20:26:07,whatsapp,SEGUNDA VIA DA NOTA FISCAL,invoice_copy,0.80,no,
+C0378,2026-12-01T20:34:43,site,alterar endereço,change_address,0.61,no,
+C0379,2026-12-01T20:34:53,site,meu reembolso ainda não caiu,fallback,0.14,no,
+C0380,2026-12-01T20:51:58,site,dá para parcelar no cartão?,payment_methods,0.80,no,
+C0381,2026-12-01T21:02:21,app,dá para parcelar no cartão?,payment_methods,0.75,no,3
+C0382,2026-12-01T21:11:36,whatsapp,falar com uma pessoa,talk_to_agent,0.83,yes,
+C0383,2026-12-01T21:24:12,whatsapp,posso pagar com vale refeição,payment_methods,0.79,no,
+C0384,2026-12-02T08:00:41,app,aceita pix?,payment_methods,0.83,no,
+C0385,2026-12-02T08:25:06,site,ENVIAR NOTA FISCAL POR E-MAIL,invoice_copy,0.68,no,4
+C0386,2026-12-02T08:55:43,app,aceita pix?,payment_methods,0.68,no,
+C0387,2026-12-02T08:55:49,site,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.91,no,
+C0388,2026-12-02T09:03:38,site,onde está meu pedido,order_status,0.87,no,1
+C0389,2026-12-02T09:04:19,whatsapp,trocar o local de entrega,change_address,0.45,no,
+C0390,2026-12-02T09:04:34,whatsapp,Cancelar compra?,cancel_order,0.68,no,5
+C0391,2026-12-02T09:08:06,whatsapp,atendente humano por favor,talk_to_agent,0.76,yes,
+C0392,2026-12-02T09:09:06,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.79,no,5
+C0393,2026-12-02T09:51:31,whatsapp,meu pedido já saiu para entrega?,order_status,0.93,no,
+C0394,2026-12-02T10:36:12,site,atendente humano por favor,talk_to_agent,0.89,no,
+C0395,2026-12-02T10:36:24,whatsapp,meu pedido já saiu para entrega?,order_status,0.95,no,
+C0396,2026-12-02T10:48:48,site,Como cancelo o pedido?.,cancel_order,0.83,no,3
+C0397,2026-12-02T11:33:00,site,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.82,no,
+C0398,2026-12-02T11:41:18,whatsapp,recebi o pedido errado,fallback,0.18,yes,3
+C0399,2026-12-02T11:57:59,site,CADÊ MINHA NOTA FISCAL,invoice_copy,0.78,no,4
+C0400,2026-12-02T12:20:54,whatsapp,quero trocar o produto,fallback,0.19,yes,
+C0401,2026-12-02T12:49:44,whatsapp,aceita pix?,payment_methods,0.76,no,
+C0402,2026-12-02T13:05:52,app,Falar com uma pessoa?,talk_to_agent,0.95,yes,5
+C0403,2026-12-02T13:26:12,site,me transfere para um atendente,talk_to_agent,0.85,yes,
+C0404,2026-12-02T13:46:08,whatsapp,Meu pedido atrasou.,order_status,0.85,no,4
+C0405,2026-12-02T14:17:02,site,Quanto tempo falta para chegar meu pedido.,order_status,0.93,no,
+C0406,2026-12-02T15:11:55,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.80,no,4
+C0407,2026-12-02T15:17:02,app,recebi o pedido errado,fallback,0.32,yes,
+C0408,2026-12-02T15:21:22,whatsapp,alterar endereço,change_address,0.58,yes,3
+C0409,2026-12-02T15:45:42,whatsapp,qual o status do meu pedido?,order_status,0.79,no,5
+C0410,2026-12-02T16:12:23,site,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.88,no,
+C0411,2026-12-02T16:14:37,whatsapp,CADÊ MINHA NOTA FISCAL,invoice_copy,0.75,no,4
+C0412,2026-12-02T16:45:20,whatsapp,segunda via da nota fiscal,invoice_copy,0.78,no,
+C0413,2026-12-02T17:03:39,app,RECEBI O PEDIDO ERRADO,fallback,0.23,no,
+C0414,2026-12-02T17:04:14,whatsapp,MEU PEDIDO ATRASOU,order_status,0.86,yes,
+C0415,2026-12-02T17:17:48,site,quero trocar o produto,fallback,0.13,yes,
+C0416,2026-12-02T17:23:51,whatsapp,errei o endereço do pedido,change_address,0.59,yes,4
+C0417,2026-12-02T17:25:49,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.99,no,5
+C0418,2026-12-02T17:25:54,app,PRECISO DA NOTA FISCAL DO PEDIDO,invoice_copy,0.87,no,
+C0419,2026-12-02T17:29:40,site,enviar nota fiscal por e-mail,invoice_copy,0.76,no,
+C0420,2026-12-02T17:39:04,whatsapp,Segunda via da nota fiscal,invoice_copy,0.75,no,
+C0421,2026-12-02T17:42:01,whatsapp,oi,fallback,0.21,no,
+C0422,2026-12-02T18:01:31,app,meu pedido atrasou,order_status,0.91,no,
+C0423,2026-12-02T18:10:28,whatsapp,O entregador não encontrou meu endereço!,fallback,0.25,no,3
+C0424,2026-12-02T18:57:53,whatsapp,Errei o endereço do pedido!,change_address,0.54,no,
+C0425,2026-12-02T19:20:13,site,quais formas de pagamento vocês aceitam por favor,payment_methods,0.78,no,3
+C0426,2026-12-02T19:24:22,app,Trocar o local de entrega!,change_address,0.64,yes,
+C0427,2026-12-02T19:34:03,site,DÁ PARA PARCELAR NO CARTÃO?,payment_methods,0.76,no,5
+C0428,2026-12-02T19:37:01,app,enviar nota fiscal por e-mail,invoice_copy,0.80,no,
+C0429,2026-12-02T19:37:16,whatsapp,Segunda via da nota fiscal,invoice_copy,0.90,yes,
+C0430,2026-12-02T19:53:19,site,rastrear pedido,order_status,0.99,no,
+C0431,2026-12-02T19:54:18,whatsapp,trocar o local de entrega,change_address,0.60,yes,
+C0432,2026-12-02T20:24:05,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.99,no,
+C0433,2026-12-02T20:45:18,whatsapp,meu pedido atrasou,order_status,0.99,no,
+C0434,2026-12-02T21:01:30,whatsapp,ERREI O ENDEREÇO DO PEDIDO,change_address,0.63,no,
+C0435,2026-12-02T21:12:21,site,Posso pagar com vale refeição.,payment_methods,0.78,no,5
+C0436,2026-12-03T08:18:26,app,meu pedido atrasou,order_status,0.91,no,3
+C0437,2026-12-03T08:23:15,site,onde está meu pedido,order_status,0.92,no,
+C0438,2026-12-03T08:56:46,site,o cupom de desconto não funcionou,fallback,0.17,no,
+C0439,2026-12-03T09:02:53,app,Alterar endereço,change_address,0.57,yes,2
+C0440,2026-12-03T09:12:28,whatsapp,o cupom de desconto não funcionou,fallback,0.30,no,2
+C0441,2026-12-03T09:47:14,whatsapp,trocar o local de entrega,change_address,0.48,yes,
+C0442,2026-12-03T10:13:46,whatsapp,onde está meu pedido por favor,order_status,0.91,no,
+C0443,2026-12-03T11:12:13,site,Posso pagar com vale refeição?,payment_methods,0.96,no,
+C0444,2026-12-03T11:26:51,whatsapp,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.91,no,
+C0445,2026-12-03T13:03:25,whatsapp,meu reembolso ainda não caiu,fallback,0.26,no,
+C0446,2026-12-03T13:06:43,whatsapp,TROCAR O LOCAL DE ENTREGA,change_address,0.54,no,
+C0447,2026-12-03T13:11:00,app,quero cancelar meu pedido,cancel_order,0.86,yes,
+C0448,2026-12-03T13:33:43,app,TROCAR O LOCAL DE ENTREGA,change_address,0.38,no,
+C0449,2026-12-03T13:55:17,whatsapp,cancelar compra,cancel_order,0.83,no,
+C0450,2026-12-03T14:05:49,site,preciso da nota fiscal do pedido,invoice_copy,0.70,no,
+C0451,2026-12-03T14:25:45,whatsapp,atendente humano por favor,talk_to_agent,0.80,yes,4
+C0452,2026-12-03T14:48:21,app,quero cancelar meu pedido,cancel_order,0.81,yes,
+C0453,2026-12-03T15:28:00,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.66,no,
+C0454,2026-12-03T16:02:16,whatsapp,Quero trocar o produto?,fallback,0.25,yes,
+C0455,2026-12-03T16:48:17,site,Preciso cancelar o pedido de hoje?,cancel_order,0.66,no,5
+C0456,2026-12-03T17:12:35,site,me transfere para um atendente,talk_to_agent,0.93,yes,
+C0457,2026-12-03T17:24:49,whatsapp,trocar o local de entrega,change_address,0.62,yes,
+C0458,2026-12-03T17:38:02,app,Meu reembolso ainda não caiu!,fallback,0.27,yes,1
+C0459,2026-12-03T18:30:44,site,dá para parcelar no cartão? por favor,payment_methods,0.78,no,
+C0460,2026-12-03T18:45:49,whatsapp,Meu pedido atrasou!,order_status,0.86,no,
+C0461,2026-12-03T19:22:31,whatsapp,posso pagar com vale refeição,payment_methods,0.88,no,
+C0462,2026-12-03T20:11:10,whatsapp,atendente humano por favor,talk_to_agent,0.83,yes,
+C0463,2026-12-03T20:11:29,app,quero cancelar meu pedido,cancel_order,0.89,no,
+C0464,2026-12-03T20:21:36,app,segunda via da nota fiscal,invoice_copy,0.80,no,5
+C0465,2026-12-03T20:34:05,app,dá para parcelar no cartão?,payment_methods,0.73,no,
+C0466,2026-12-03T21:29:45,whatsapp,Preciso cancelar o pedido de hoje?,cancel_order,0.70,no,5
+C0467,2026-12-03T21:34:57,whatsapp,preciso cancelar o pedido de hoje,cancel_order,0.75,no,
+C0468,2026-12-03T21:41:48,whatsapp,preciso da nota fiscal do pedido,invoice_copy,0.85,no,
+C0469,2026-12-03T21:48:31,whatsapp,RASTREAR PEDIDO,order_status,0.91,no,5
+C0470,2026-12-03T21:58:30,whatsapp,Cadê minha nota fiscal,invoice_copy,0.81,no,5
+C0471,2026-12-04T08:18:38,whatsapp,QUERO CANCELAR MEU PEDIDO,cancel_order,0.72,no,
+C0472,2026-12-04T08:32:58,site,falar com uma pessoa,talk_to_agent,0.81,yes,5
+C0473,2026-12-04T09:02:57,whatsapp,QUAIS FORMAS DE PAGAMENTO VOCÊS ACEITAM,payment_methods,0.71,no,4
+C0474,2026-12-04T09:35:34,whatsapp,Quais formas de pagamento vocês aceitam!,payment_methods,0.85,no,
+C0475,2026-12-04T09:35:57,app,Onde está meu pedido.,order_status,0.83,no,4
+C0476,2026-12-04T09:47:48,whatsapp,Recebi o pedido errado!,fallback,0.34,yes,4
+C0477,2026-12-04T09:49:57,whatsapp,qual o status do meu pedido?,order_status,0.81,no,
+C0478,2026-12-04T10:04:23,app,Segunda via da nota fiscal.,invoice_copy,0.85,no,
+C0479,2026-12-04T10:16:57,whatsapp,me transfere para um atendente,talk_to_agent,0.92,yes,4
+C0480,2026-12-04T10:31:33,whatsapp,qual o status do meu pedido?,order_status,0.83,no,3
+C0481,2026-12-04T10:31:41,whatsapp,o cupom de desconto não funcionou,fallback,0.27,no,1
+C0482,2026-12-04T10:49:07,site,meu pedido atrasou,order_status,0.96,no,3
+C0483,2026-12-04T10:50:44,site,quero trocar o produto,fallback,0.21,no,
+C0484,2026-12-04T11:14:44,app,Quero trocar o produto,fallback,0.21,yes,1
+C0485,2026-12-04T12:01:53,site,Quanto tempo falta para chegar meu pedido,order_status,0.98,no,
+C0486,2026-12-04T12:23:28,whatsapp,rastrear pedido por favor,order_status,0.84,no,
+C0487,2026-12-04T12:29:54,whatsapp,aceita pix?,payment_methods,0.93,no,5
+C0488,2026-12-04T12:39:51,site,RECEBI O PEDIDO ERRADO,fallback,0.10,no,
+C0489,2026-12-04T13:06:34,site,meu pedido já saiu para entrega?,order_status,0.99,yes,5
+C0490,2026-12-04T13:13:26,app,quero mudar o endereço de entrega,change_address,0.48,yes,
+C0491,2026-12-04T13:29:47,whatsapp,QUAL O STATUS DO MEU PEDIDO?,order_status,0.81,no,
+C0492,2026-12-04T13:49:36,site,preciso cancelar o pedido de hoje,cancel_order,0.88,no,
+C0493,2026-12-04T13:51:08,site,segunda via da nota fiscal,invoice_copy,0.87,no,2
+C0494,2026-12-04T13:55:45,site,meu reembolso ainda não caiu,fallback,0.29,no,3
+C0495,2026-12-04T14:02:25,app,Quanto tempo falta para chegar meu pedido!,order_status,0.86,yes,
+C0496,2026-12-04T14:28:48,site,alterar endereço,change_address,0.65,yes,2
+C0497,2026-12-04T14:31:01,whatsapp,quero cancelar meu pedido,cancel_order,0.86,no,
+C0498,2026-12-04T14:35:00,whatsapp,meu pedido já saiu para entrega?,order_status,0.77,no,
+C0499,2026-12-04T14:50:24,whatsapp,enviar nota fiscal por e-mail,invoice_copy,0.78,no,
+C0500,2026-12-04T15:12:07,whatsapp,QUANTO TEMPO FALTA PARA CHEGAR MEU PEDIDO,order_status,0.89,no,
+C0501,2026-12-04T15:13:12,site,Meu pedido já saiu para entrega??,order_status,0.93,no,
+C0502,2026-12-04T16:57:15,site,Me transfere para um atendente.,talk_to_agent,0.34,yes,
+C0503,2026-12-04T17:06:27,site,O entregador não encontrou meu endereço?,fallback,0.15,no,
+C0504,2026-12-04T17:09:23,site,Onde está meu pedido.,order_status,0.88,no,
+C0505,2026-12-04T17:21:53,app,RASTREAR PEDIDO,order_status,0.87,no,
+C0506,2026-12-04T17:59:27,site,quanto tempo falta para chegar meu pedido,order_status,0.94,no,
+C0507,2026-12-04T18:12:48,whatsapp,Qual o status do meu pedido?.,order_status,0.32,no,
+C0508,2026-12-04T18:17:27,app,quero mudar o endereço de entrega,change_address,0.64,no,
+C0509,2026-12-04T19:03:45,whatsapp,Como cancelo o pedido??,cancel_order,0.74,no,
+C0510,2026-12-04T19:12:45,whatsapp,rastrear pedido,order_status,0.95,no,
+C0511,2026-12-04T19:47:05,whatsapp,preciso da nota fiscal do pedido por favor,invoice_copy,0.81,no,
+C0512,2026-12-04T20:19:58,site,PRECISO CANCELAR O PEDIDO DE HOJE,cancel_order,0.87,yes,
+C0513,2026-12-04T20:20:27,site,recebi o pedido errado,fallback,0.08,yes,
+C0514,2026-12-04T20:24:24,app,preciso cancelar o pedido de hoje,cancel_order,0.87,no,
+C0515,2026-12-04T20:39:51,app,o entregador não encontrou meu endereço,fallback,0.23,yes,1
+C0516,2026-12-04T21:37:06,site,Errei o endereço do pedido.,change_address,0.67,no,
+C0517,2026-12-04T21:43:33,site,cadê minha nota fiscal,invoice_copy,0.85,no,4
+C0518,2026-12-04T21:59:02,app,Meu reembolso ainda não caiu!,fallback,0.22,no,
+C0519,2026-12-05T08:22:34,whatsapp,meu pedido atrasou por favor,order_status,0.92,no,5
+C0520,2026-12-05T08:24:56,site,errei o endereço do pedido,change_address,0.65,no,
+C0521,2026-12-05T08:55:41,whatsapp,MEU PEDIDO ATRASOU,order_status,0.82,no,
+C0522,2026-12-05T09:05:24,site,aceita pix?,payment_methods,0.88,no,5
+C0523,2026-12-05T09:49:27,whatsapp,como cancelo o pedido?,cancel_order,0.90,no,5
+C0524,2026-12-05T09:53:54,whatsapp,Enviar nota fiscal por e-mail,invoice_copy,0.83,no,5
+C0525,2026-12-05T11:55:08,whatsapp,rastrear pedido,order_status,0.86,no,4
+C0526,2026-12-05T12:10:50,whatsapp,dá para parcelar no cartão?,payment_methods,0.77,no,
+C0527,2026-12-05T12:22:01,whatsapp,segunda via da nota fiscal por favor,invoice_copy,0.74,no,
+C0528,2026-12-05T12:45:54,whatsapp,COMO CANCELO O PEDIDO?,cancel_order,0.78,no,
+C0529,2026-12-05T13:10:38,site,quanto tempo falta para chegar meu pedido,order_status,0.86,no,
+C0530,2026-12-05T13:22:56,site,alterar endereço,change_address,0.74,no,
+C0531,2026-12-05T14:22:37,site,errei o endereço do pedido,change_address,0.62,no,
+C0532,2026-12-05T14:54:57,app,quero mudar o endereço de entrega,change_address,0.69,no,4
+C0533,2026-12-05T15:02:06,site,como cancelo o pedido?,cancel_order,0.74,no,5
+C0534,2026-12-05T15:18:27,site,quanto tempo falta para chegar meu pedido,order_status,0.34,no,
+C0535,2026-12-05T16:02:27,whatsapp,onde está meu pedido,order_status,0.99,no,
+C0536,2026-12-05T16:14:24,site,onde está meu pedido por favor,order_status,0.97,no,
+C0537,2026-12-05T16:30:15,site,Dá para parcelar no cartão?!,payment_methods,0.79,no,4
+C0538,2026-12-05T16:35:01,whatsapp,quero cancelar meu pedido,cancel_order,0.77,no,
+C0539,2026-12-05T16:41:19,whatsapp,qual o status do meu pedido?,order_status,0.99,no,
+C0540,2026-12-05T16:51:42,site,recebi o pedido errado,fallback,0.26,no,
+C0541,2026-12-05T17:14:40,site,kkkk,fallback,0.06,yes,
+C0542,2026-12-05T17:26:26,whatsapp,Meu pedido já saiu para entrega?!,order_status,0.36,yes,5
+C0543,2026-12-05T17:43:10,site,QUERO CANCELAR MEU PEDIDO,cancel_order,0.81,no,
+C0544,2026-12-05T18:02:48,whatsapp,Quais formas de pagamento vocês aceitam,payment_methods,0.81,no,5
+C0545,2026-12-05T18:37:42,site,Meu pedido atrasou,order_status,0.87,no,4
+C0546,2026-12-05T18:41:27,whatsapp,quero falar com um atendente por favor,talk_to_agent,0.84,yes,
+C0547,2026-12-05T18:51:00,site,preciso cancelar o pedido de hoje,cancel_order,0.82,no,4
+C0548,2026-12-05T19:57:02,whatsapp,quais formas de pagamento vocês aceitam,payment_methods,0.72,no,
+C0549,2026-12-05T20:18:41,whatsapp,quero cancelar meu pedido,cancel_order,0.75,no,
+C0550,2026-12-05T20:22:04,app,Quero mudar o endereço de entrega,change_address,0.58,no,
+C0551,2026-12-05T21:02:57,whatsapp,onde está meu pedido,order_status,0.95,no,4
+C0552,2026-12-05T21:18:29,whatsapp,Meu reembolso ainda não caiu,fallback,0.18,no,
+C0553,2026-12-06T08:05:59,site,Quero falar com um atendente.,talk_to_agent,0.76,yes,
+C0554,2026-12-06T08:15:02,whatsapp,meu reembolso ainda não caiu,fallback,0.11,no,
+C0555,2026-12-06T08:35:17,whatsapp,Rastrear pedido.,order_status,0.90,no,
+C0556,2026-12-06T08:53:07,whatsapp,Aceita pix?!,payment_methods,0.76,no,4
+C0557,2026-12-06T08:54:48,app,rastrear pedido,order_status,0.92,no,
+C0558,2026-12-06T09:09:40,whatsapp,meu reembolso ainda não caiu,fallback,0.20,no,
+C0559,2026-12-06T09:28:10,site,onde está meu pedido,order_status,0.99,yes,5
+C0560,2026-12-06T10:01:25,app,posso pagar com vale refeição,payment_methods,0.80,no,4
+C0561,2026-12-06T10:57:34,whatsapp,cancelar compra,cancel_order,0.81,no,4
+C0562,2026-12-06T11:03:15,whatsapp,quero falar com um atendente,talk_to_agent,0.92,yes,
+C0563,2026-12-06T11:24:57,whatsapp,qual o status do meu pedido?,order_status,0.90,no,
+C0564,2026-12-06T11:25:07,app,preciso da nota fiscal do pedido,invoice_copy,0.88,no,2
+C0565,2026-12-06T11:31:17,whatsapp,Posso pagar com vale refeição!,payment_methods,0.85,no,
+C0566,2026-12-06T12:11:35,whatsapp,Quais formas de pagamento vocês aceitam?,payment_methods,0.75,no,
+C0567,2026-12-06T12:26:50,app,errei o endereço do pedido por favor,change_address,0.76,no,3
+C0568,2026-12-06T12:56:02,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.90,no,5
+C0569,2026-12-06T13:10:23,whatsapp,onde está meu pedido,order_status,0.99,no,
+C0570,2026-12-06T13:26:48,site,trocar o local de entrega,change_address,0.76,no,
+C0571,2026-12-06T13:36:12,site,TROCAR O LOCAL DE ENTREGA,change_address,0.65,yes,5
+C0572,2026-12-06T13:36:27,site,alterar endereço,change_address,0.75,no,5
+C0573,2026-12-06T13:59:51,whatsapp,quero falar com um atendente,talk_to_agent,0.86,yes,4
+C0574,2026-12-06T14:13:29,site,Quais formas de pagamento vocês aceitam?,payment_methods,0.89,no,3
+C0575,2026-12-06T14:53:00,whatsapp,meu pedido já saiu para entrega?,order_status,0.90,no,5
+C0576,2026-12-06T14:59:04,whatsapp,quero mudar o endereço de entrega,change_address,0.32,no,5
+C0577,2026-12-06T15:36:56,whatsapp,Onde está meu pedido.,order_status,0.97,no,
+C0578,2026-12-06T15:51:18,site,Rastrear pedido,order_status,0.95,no,3
+C0579,2026-12-06T16:21:01,whatsapp,quero cancelar meu pedido,cancel_order,0.90,no,
+C0580,2026-12-06T16:41:21,whatsapp,Preciso cancelar o pedido de hoje?,cancel_order,0.84,no,5
+C0581,2026-12-06T17:22:09,site,MEU PEDIDO ATRASOU,order_status,0.90,no,
+C0582,2026-12-06T17:24:51,app,onde está meu pedido,order_status,0.90,no,4
+C0583,2026-12-06T17:26:23,whatsapp,Meu reembolso ainda não caiu.,fallback,0.16,no,2
+C0584,2026-12-06T17:37:25,site,Quais formas de pagamento vocês aceitam,payment_methods,0.78,no,
+C0585,2026-12-06T17:41:48,site,Preciso cancelar o pedido de hoje,cancel_order,0.78,no,
+C0586,2026-12-06T18:04:24,app,Aceita pix?,payment_methods,0.80,no,
+C0587,2026-12-06T18:08:44,app,Me transfere para um atendente?,talk_to_agent,0.79,yes,
+C0588,2026-12-06T18:41:56,site,cadê minha nota fiscal,invoice_copy,0.84,no,
+C0589,2026-12-06T18:43:14,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.92,no,
+C0590,2026-12-06T18:43:30,whatsapp,MEU PEDIDO JÁ SAIU PARA ENTREGA?,order_status,0.94,no,4
+C0591,2026-12-06T18:55:09,whatsapp,PRECISO CANCELAR O PEDIDO DE HOJE,cancel_order,0.86,no,4
+C0592,2026-12-06T19:15:45,whatsapp,me transfere para um atendente,talk_to_agent,0.85,yes,
+C0593,2026-12-06T19:43:25,whatsapp,quanto tempo falta para chegar meu pedido,order_status,0.82,no,4
+C0594,2026-12-06T20:43:29,app,quero cancelar meu pedido,cancel_order,0.83,no,5
+C0595,2026-12-06T20:49:43,whatsapp,posso pagar com vale refeição,payment_methods,0.78,no,
+C0596,2026-12-06T20:51:38,whatsapp,Qual o status do meu pedido?!,order_status,0.93,no,2
+C0597,2026-12-06T20:58:27,app,recebi o pedido errado,fallback,0.24,yes,
+C0598,2026-12-06T21:04:52,site,oi,fallback,0.34,yes,
+C0599,2026-12-06T21:28:53,whatsapp,cancelar compra,cancel_order,0.86,no,5
+C0600,2026-12-06T21:52:18,whatsapp,quero cancelar meu pedido,cancel_order,0.86,yes,
