@@ -1,6 +1,6 @@
 [Português](README.md) | English
 
-# chatbot-insights
+# Chatbot conversation report
 
 Reads a chatbot's conversation history (CSV) and generates an HTML report showing the messages the bot did not understand, where users are handed off to a human agent, and the intents with the lowest confidence.
 
@@ -36,8 +36,8 @@ Working with chatbots, reviewing conversations to find unrecognized messages and
 ### Installation
 
 ```bash
-git clone https://github.com/ALEX-OLIVEIRA-git/chatbot-insights.git
-cd chatbot-insights
+git clone https://github.com/ALEX-OLIVEIRA-git/chatbot-conversation-report.git
+cd chatbot-conversation-report
 ```
 
 ### Running

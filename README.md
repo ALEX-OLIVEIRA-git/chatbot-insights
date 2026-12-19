@@ -1,6 +1,6 @@
 Português | [English](README.en.md)
 
-# chatbot-insights
+# Relatório de conversas do chatbot
 
 Lê o histórico de conversas de um chatbot (CSV) e gera um relatório HTML com as mensagens que o bot não entendeu, os pontos de transbordo para atendente e as intenções com menor confiança.
 
@@ -36,8 +36,8 @@ No dia a dia com chatbots, analisar conversas para achar mensagens não reconhec
 ### Instalação
 
 ```bash
-git clone https://github.com/ALEX-OLIVEIRA-git/chatbot-insights.git
-cd chatbot-insights
+git clone https://github.com/ALEX-OLIVEIRA-git/chatbot-conversation-report.git
+cd chatbot-conversation-report
 ```
 
 ### Execução
